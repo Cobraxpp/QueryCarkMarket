@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Catálogo Cardmarket</title>
+  <style>
+    body { font-family: 'Segoe UI', Arial, sans-serif; margin: 20px; background: #f9f9f9; }
+    table { border-collapse: collapse; width: 100%; background: white; }
+    th, td { border: 1px solid #ddd; padding: 10px; text-align: left; }
+    th { background: #333; color: white; }
+    input { margin-bottom: 15px; padding: 10px; width: 300px; border: 1px solid #ccc; border-radius: 4px; }
+
+    /* Clases de colores para precios */
+    .precio-avg { color: #2e7d32; font-weight: bold; }
+    .precio-trend { color: #1565c0; }
+    .precio-low { color: #c62828; }
+
+    /* Animación para el Badge FOIL */
+    .badge-foil {
+      background: linear-gradient(45deg, #ffd700, #fff, #ffd700);
+      background-size: 200% auto;
+      color: #5d4b00;
+      font-size: 0.7rem;
+      font-weight: bold;
+      padding: 3px 8px;
+      border-radius: 10px;
+      border: 1px solid #dbb400;
+      animation: shine 2s linear infinite;
+      display: inline-block;
+    }
+
+    @keyframes shine {
+      to { background-position: 200% center; }
+    }
+  </style>
+</head>
+<body>
+
+<h2>Catálogo de cartas</h2>
+
+<input id="search" placeholder="Buscar por nombre...">
+
+<table>
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Nombre</th>
+      <th>Fecha Adición</th>
+      <th>Precio Medio</th>
+      <th>Tendencia</th>
+      <th>Precio Bajo</th>
+      <th>Edición Foil</th> </tr>
+  </thead>
+  <tbody id="tabla"></tbody>
+</table>
+
+<script src="app.js"></script>
+</body>
+</html>
